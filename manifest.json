@@ -1,6 +1,6 @@
 {
   "name": "MYSTICLAND",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "minecraft": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -19,11 +19,6 @@
       "path": "mods/blur-fabric-6.3.1+26.3.jar",
       "sha256": "90c1ad07e6a10b368d6847087b98a29803feea642795a1d9783b740c8b6455a8",
       "size": 210270
-    },
-    {
-      "path": "mods/chest-preview-1.0.0+26.3.jar",
-      "sha256": "debf60ab9377b02be25bdf3f2477cec41cb504fa8ede9f832c30b76bab36d21d",
-      "size": 100755
     },
     {
       "path": "mods/cloth-config-fabric-26.3.161.jar",
