@@ -1,0 +1,264 @@
+<!doctype html>
+<!-- made by m0rc1 | index.html -->
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MYSTICLAND — лаунчер</title>
+  <meta name="description" content="Mystic Launcher: один маленький exe для сервера MYSTICLAND. Сборка модов обновляется сама, Java и Fabric встроены, есть каталог ресурспаков и шейдеров.">
+  <meta name="theme-color" content="#051619">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="MYSTICLAND — лаунчер">
+  <meta property="og:description" content="Скачал, ввёл ник, играешь. Сборка и всё нужное обновляется само.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://lidamargin-coder.github.io/mysticland-mods/img/main.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/pixelify-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/pixelify-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#features">К содержанию</a>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#top" aria-label="MYSTICLAND — наверх">
+        <img src="favicon.svg" alt="" width="28" height="28">
+        <span>MYSTICLAND</span>
+      </a>
+      <nav class="nav" aria-label="Разделы">
+        <a href="#features">Возможности</a>
+        <a href="#screens">Скриншоты</a>
+        <a href="#install">Установка</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <a class="btn btn-sm js-download" href="https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe" download>Скачать</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <p class="eyebrow">Добро пожаловать в</p>
+          <h1 class="word"><span>MYSTICLAND</span></h1>
+          <p class="lead">Свой лаунчер для сервера. Один маленький файл: скачал, ввёл ник и играешь. Сборка модов, Java и всё нужное обновляется само.</p>
+          <div class="cta">
+            <a class="btn btn-lg js-download" href="https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe" download>
+              <svg class="ico" viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><path d="M3 0h2v4h2v1H6v1H5v1H3V6H2V5H1V4h2z" fill="currentColor"/><path d="M0 7h8v1H0z" fill="currentColor"/></svg>
+              Скачать для Windows
+            </a>
+            <button class="btn btn-ghost btn-lg" type="button" id="copy-ip" data-ip="185.229.207.17:30861">Скопировать IP</button>
+          </div>
+          <p class="meta">
+            <span>Версия <b id="ver">1.2.3</b></span>
+            <span aria-hidden="true">·</span>
+            <span id="size">463 КБ</span>
+            <span aria-hidden="true">·</span>
+            <span>Windows 10 / 11</span>
+          </p>
+          <p class="copied" id="copied" role="status" aria-live="polite"></p>
+        </div>
+        <figure class="hero-shot">
+          <img src="img/main.png" width="1000" height="640" alt="Главный экран Mystic Launcher: поле ника, кнопка «Играть», статус сервера в шапке">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">Что внутри</p>
+          <h2>Всё, чтобы просто играть</h2>
+          <p class="sec-lead">Лаунчер сделан под один сервер, поэтому в нём нет лишнего: ничего не нужно настраивать и устанавливать.</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <span class="px" data-ico="play"></span>
+            <h3>Играть в один клик</h3>
+            <p>Введите ник и нажмите «Играть». Вход по нику без аккаунта, а сервер MYSTICLAND уже добавлен в список.</p>
+          </article>
+          <article class="card">
+            <span class="px blue" data-ico="update"></span>
+            <h3>Сборка всегда свежая</h3>
+            <p>При каждом запуске лаунчер сверяет моды с репозиторием на GitHub и докачивает только то, что изменилось. Лишнее из сборки удаляется само.</p>
+          </article>
+          <article class="card">
+            <span class="px" data-ico="chip"></span>
+            <h3>Java и Fabric внутри</h3>
+            <p>Minecraft 26.3, Fabric, подходящая Java и ресурсы скачиваются сами при первом запуске. Ставить ничего не нужно.</p>
+          </article>
+          <article class="card">
+            <span class="px blue" data-ico="grid"></span>
+            <h3>Каталог паков и шейдеров</h3>
+            <p>Встроенный каталог Modrinth: ищите ресурспаки и шейдеры, ставьте в один клик, включайте и удаляйте прямо из лаунчера.</p>
+          </article>
+          <article class="card">
+            <span class="px" data-ico="bars"></span>
+            <h3>Онлайн сервера под рукой</h3>
+            <p>Сколько игроков сейчас на сервере, видно в шапке окна. Лаунчер сам создаёт ярлык на рабочем столе.</p>
+          </article>
+          <article class="card">
+            <span class="px blue" data-ico="doc"></span>
+            <h3>Обновляется и помогает</h3>
+            <p>Сам обновляет и себя. Если что-то сломалось, «Отчёт» в настройках одним кликом копирует версии и логи для администратора.</p>
+          </article>
+        </div>
+        <ul class="facts" aria-label="Коротко о лаунчере">
+          <li><b>0,5 МБ</b><span>один exe, без установщика</span></li>
+          <li><b>26.3</b><span>Minecraft · Fabric 0.20.1</span></li>
+          <li><b>0</b><span>ручных настроек</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="screens">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">Как это выглядит</p>
+          <h2>Скриншоты</h2>
+          <p class="sec-lead">Нажмите на картинку, чтобы открыть её крупно.</p>
+        </header>
+        <div class="gallery">
+          <figure>
+            <button class="shot" type="button" data-i="0"><img src="img/main.png" width="1000" height="640" loading="lazy" alt="Главный экран лаунчера"></button>
+            <figcaption><strong>Главный экран</strong><span>Ник, кнопка «Играть», статус сервера и версия сборки.</span></figcaption>
+          </figure>
+          <figure>
+            <button class="shot" type="button" data-i="1"><img src="img/splash.png" width="1000" height="640" loading="lazy" alt="Экран загрузки с полосой прогресса"></button>
+            <figcaption><strong>Загрузка</strong><span>Пока идёт заставка, лаунчер проверяет обновления и заранее готовит каталог.</span></figcaption>
+          </figure>
+          <figure>
+            <button class="shot" type="button" data-i="2"><img src="img/catalog-resourcepacks.png" width="1000" height="640" loading="lazy" alt="Каталог ресурспаков с иконками и кнопками «Установить»"></button>
+            <figcaption><strong>Каталог: ресурспаки</strong><span>Поиск по Modrinth, настоящие иконки, установка в один клик.</span></figcaption>
+          </figure>
+          <figure>
+            <button class="shot" type="button" data-i="3"><img src="img/catalog-shaders.png" width="1000" height="640" loading="lazy" alt="Каталог шейдеров"></button>
+            <figcaption><strong>Каталог: шейдеры</strong><span>Популярные шейдеры для версии игры, с фильтром по версии.</span></figcaption>
+          </figure>
+          <figure>
+            <button class="shot" type="button" data-i="4"><img src="img/catalog-installed.png" width="1000" height="640" loading="lazy" alt="Список установленных паков с кнопками «Выключить» и «Удалить»"></button>
+            <figcaption><strong>Установленное</strong><span>Включайте и выключайте паки, удаляйте ненужные (они уходят в корзину).</span></figcaption>
+          </figure>
+          <figure>
+            <button class="shot" type="button" data-i="5"><img src="img/settings.png" width="1000" height="640" loading="lazy" alt="Настройки: память, папка игры, логи и обновление лаунчера"></button>
+            <figcaption><strong>Настройки</strong><span>Память для игры, папка игры, логи, отчёт об ошибке и обновление лаунчера.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="eyebrow">Три шага</p>
+          <h2>Как начать играть</h2>
+        </header>
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <div>
+              <h3>Скачайте лаунчер</h3>
+              <p>Файл <code>Mystic Launcher.exe</code> весит меньше мегабайта. Положите его куда удобно: при запуске он сам создаст ярлык на рабочем столе.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <div>
+              <h3>Запустите и введите ник</h3>
+              <p>Ник: от 3 до 16 символов, латиница, цифры и «_». Если Windows показала синее окно SmartScreen, нажмите «Подробнее» и «Выполнить в любом случае»: у файла нет платной цифровой подписи.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <div>
+              <h3>Нажмите «Играть»</h3>
+              <p>Первый запуск скачает игру и Java (около 600 МБ). Потом лаунчер будет докачивать только обновления сборки.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="server">
+          <div>
+            <p class="eyebrow">Сервер</p>
+            <h3>MYSTICLAND · Minecraft 26.3 · Fabric</h3>
+            <p>Лаунчер добавляет сервер в список сам. Если хотите зайти вручную, адрес:</p>
+          </div>
+          <button class="ip" type="button" id="copy-ip2" data-ip="185.229.207.17:30861" aria-label="Скопировать адрес сервера">
+            <code>185.229.207.17:30861</code>
+            <span>Скопировать</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap narrow">
+        <header class="sec-head">
+          <p class="eyebrow">Частые вопросы</p>
+          <h2>Вопросы и ответы</h2>
+        </header>
+        <div class="faq">
+          <details>
+            <summary>Нужно ли что-то устанавливать, кроме лаунчера?</summary>
+            <p>Нет. Java, Minecraft 26.3, Fabric и моды лаунчер скачивает сам. Всё лежит в папке <code>%APPDATA%\.mysticland</code>.</p>
+          </details>
+          <details>
+            <summary>Нужен ли аккаунт?</summary>
+            <p>Лаунчер входит по нику, без аккаунта Microsoft. Ник сохраняется, поэтому скин и инвентарь не теряются между запусками.</p>
+          </details>
+          <details>
+            <summary>Как лаунчер обновляется?</summary>
+            <p>Сборка модов проверяется при каждом запуске лаунчера и игры. Сам лаунчер тоже обновляется: если вышла новая версия, в шапке появится кнопка «Обновить лаунчер». Файл проверяется по контрольной сумме SHA-256 перед заменой.</p>
+          </details>
+          <details>
+            <summary>Windows ругается на файл. Это безопасно?</summary>
+            <p>Файл новый и не подписан платным сертификатом, поэтому SmartScreen и некоторые антивирусы могут предупреждать. Контрольную сумму можно сверить: <code id="sha">загрузка…</code></p>
+          </details>
+          <details>
+            <summary>Что-то не работает. Что делать?</summary>
+            <p>Откройте «Настройки», нажмите «Отчёт» в строке «Логи и отчёт об ошибке» и отправьте скопированный текст администратору. В нём версии и конец логов, без вашего имени пользователя Windows.</p>
+          </details>
+          <details>
+            <summary>На каких системах работает?</summary>
+            <p>Windows 10 и 11 (64 бит). Версий для macOS и Linux нет.</p>
+          </details>
+          <details>
+            <summary>Как удалить лаунчер?</summary>
+            <p>Удалите <code>Mystic Launcher.exe</code>, ярлык с рабочего стола и папку <code>%APPDATA%\.mysticland</code>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final">
+      <div class="wrap">
+        <div class="band">
+          <h2>Готовы играть?</h2>
+          <p>Скачайте лаунчер и заходите на MYSTICLAND.</p>
+          <a class="btn btn-lg js-download" href="https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe" download>Скачать для Windows</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>made by m0rc1</p>
+      <p><a href="https://github.com/lidamargin-coder/mysticland-mods">Сборка модов на GitHub</a></p>
+      <p class="legal">MYSTICLAND не связан с Mojang и Microsoft. Minecraft — торговая марка Mojang Synergies AB.</p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Просмотр скриншота">
+    <button class="lb-close" type="button" aria-label="Закрыть">✕</button>
+    <button class="lb-nav lb-prev" type="button" aria-label="Предыдущий">‹</button>
+    <img id="lb-img" alt="">
+    <button class="lb-nav lb-next" type="button" aria-label="Следующий">›</button>
+    <p id="lb-cap"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
