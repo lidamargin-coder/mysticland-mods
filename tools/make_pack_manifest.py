@@ -1,0 +1,72 @@
+# made by m0rc1 | make_pack_manifest.py
+# Собирает manifest.json сборки из локальных папок:
+#   Клиентские моды (бета)\*.jar            -> mods/...
+#   Паки по умолчанию\resourcepacks\*.zip   -> resourcepacks/...   (стартовые: скачиваются один раз)
+#   Паки по умолчанию\shaderpacks\*.zip     -> shaderpacks/...     (стартовые: скачиваются один раз)
+# Какой пак включать по умолчанию, задаёт Паки по умолчанию\defaults.json: {"enable": {"shaderpacks/Имя.zip": "shader"}}
+# Адрес сервера, версия Minecraft и Fabric берутся из текущего manifest.json на GitHub (или из --base).
+#
+# Запуск:  python tools\make_pack_manifest.py 1.2.0
+# Результат: release\pack\manifest.json (папки mods/resourcepacks/shaderpacks заливаются в репозиторий как есть).
+import hashlib, json, os, sys, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MODS = os.path.join(ROOT, "Клиентские моды (бета)")
+PACKS = os.path.join(ROOT, "Паки по умолчанию")
+OUT = os.path.join(ROOT, "release", "pack")
+BASE_URL = "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/manifest.json"
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def load_base(arg):
+    if arg:
+        return json.load(open(arg, encoding="utf-8"))
+    req = urllib.request.Request(BASE_URL, headers={"User-Agent": "MysticLauncher-tools/1.0", "Cache-Control": "no-cache"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+version = sys.argv[1] if len(sys.argv) > 1 else None
+base_arg = sys.argv[3] if len(sys.argv) > 3 and sys.argv[2] == "--base" else None
+manifest = load_base(base_arg)
+if version:
+    manifest["version"] = version
+
+enable = {}
+dpath = os.path.join(PACKS, "defaults.json")
+if os.path.isfile(dpath):
+    enable = json.load(open(dpath, encoding="utf-8")).get("enable", {})
+
+files = []
+if os.path.isdir(MODS):
+    for name in sorted(os.listdir(MODS)):
+        full = os.path.join(MODS, name)
+        if os.path.isfile(full) and name.lower().endswith(".jar"):
+            files.append({"path": "mods/" + name, "sha256": sha256(full), "size": os.path.getsize(full)})
+for folder in ("resourcepacks", "shaderpacks"):
+    base = os.path.join(PACKS, folder)
+    if not os.path.isdir(base):
+        continue
+    for name in sorted(os.listdir(base)):
+        full = os.path.join(base, name)
+        if os.path.isfile(full) and name.lower().endswith(".zip"):
+            rel = folder + "/" + name
+            entry = {"path": rel, "sha256": sha256(full), "size": os.path.getsize(full), "seed": True}
+            if rel in enable:
+                entry["enable"] = enable[rel]
+            files.append(entry)
+
+manifest["files"] = sorted(files, key=lambda f: f["path"].lower())
+os.makedirs(OUT, exist_ok=True)
+with open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8") as out:
+    json.dump(manifest, out, ensure_ascii=False, indent=2)
+    out.write("\n")
+mods = sum(1 for f in files if f["path"].startswith("mods/"))
+print("версия %s: модов %d, стартовых паков %d -> %s" % (manifest["version"], mods, len(files) - mods, os.path.join(OUT, "manifest.json")))

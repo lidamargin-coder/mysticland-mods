@@ -1,6 +1,6 @@
 {
   "name": "MYSTICLAND",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minecraft": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -36,6 +36,11 @@
       "size": 1656122
     },
     {
+      "path": "mods/dynamic-fps-3.11.10+minecraft-26.3.0-fabric.jar",
+      "sha256": "a186d7cdfa3738935cb8425026d118013916fdcfbc060e4397d22368d0bb6594",
+      "size": 189474
+    },
+    {
       "path": "mods/emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
       "sha256": "46e281d928c9806c06b73eb4185a185ff085a8dfa42c974c98b4251f7b12c8c8",
       "size": 2246411
@@ -69,6 +74,11 @@
       "path": "mods/fzzy_config-0.7.7+fix3+26.3.jar",
       "sha256": "3d98c61215ae5eb2fe08db5cac6b0da08dc1b6f0a9ac082a3a9ead8eed736b2a",
       "size": 2375413
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+      "sha256": "4b346661cd0811d98a6df8c9faeb8fafd9326ab88248430e8bec845ef1ff6dca",
+      "size": 99586
     },
     {
       "path": "mods/immersive-hotbar-1.3.0-26.3.jar",
@@ -131,6 +141,11 @@
       "size": 169134
     },
     {
+      "path": "mods/NoChatReports-FABRIC-MC26.3-v2.21.3.jar",
+      "sha256": "0f80630feb40d644b8fdef67be2fa56f3cf12ea53c0da356b5d931c8f2fe0355",
+      "size": 226791
+    },
+    {
       "path": "mods/notenoughanimations-fabric-1.12.7-mc26.3.jar",
       "sha256": "f0c4fedede73c9455a0c437c3aebb542396d470d0beb1386b57eda7f34b7a67e",
       "size": 1866974
@@ -139,6 +154,11 @@
       "path": "mods/particular-26.3-Fabric-1.6.1.jar",
       "sha256": "1a13400267b74773697d48d8f4e76ded68053fabd976eab4d0d04552516039fd",
       "size": 374548
+    },
+    {
+      "path": "mods/Ping-Wheel-1.12.2-fabric-26.3.jar",
+      "sha256": "883c2818636dd01b4ee354e18d07337c7d1449beec27a006d9c78fa56f8968d4",
+      "size": 154123
     },
     {
       "path": "mods/plasmovoice-fabric-26.3-2.2.0-beta.4.jar",
@@ -156,9 +176,19 @@
       "size": 5100736
     },
     {
+      "path": "mods/reeses-sodium-options-fabric-2.2.5+mc26.3.jar",
+      "sha256": "b692acb0f84d7477deae48e2ba0908e1913c0d87db53daa4d23cbe646e9028f0",
+      "size": 258082
+    },
+    {
       "path": "mods/shulkerboxtooltip-fabric-5.4.3+26.3.jar",
       "sha256": "2d4a8abd7f7b66daa5073bf5ea2871b3f2d94864d2497d945f71cc961980aaa6",
       "size": 424841
+    },
+    {
+      "path": "mods/sodium-extra-fabric-0.9.5+mc26.3.jar",
+      "sha256": "486d54cd1914e8c8e49c2f02b3e760f1a0d64c0d242ae175870784582b374dc2",
+      "size": 481973
     },
     {
       "path": "mods/sodium-fabric-0.9.2+mc26.3.jar",
@@ -194,6 +224,30 @@
       "path": "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
       "sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
       "size": 1125377
+    },
+    {
+      "path": "mods/zoomify-2.17.1+mc26.3-universal.jar",
+      "sha256": "70907af2a23f6480dcedad4212204e122ae11948bc3d663f6d9babde8d3c0750",
+      "size": 580539
+    },
+    {
+      "path": "resourcepacks/BareBones_1.4.12.zip",
+      "sha256": "698dad3fa24f2d96cf2edf5fbe6ce782adf4180c4d113e79dd0fc75f70617ad3",
+      "size": 5488875,
+      "seed": true
+    },
+    {
+      "path": "resourcepacks/Faithful64x_R15.zip",
+      "sha256": "b97da00361427e0ee815383c1c95ff1ba152b9662e6757d753c0f97c9bbdbe8f",
+      "size": 19411638,
+      "seed": true
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+      "sha256": "4a61c33c87a7febe7ce898c51ca233683cd1d9854dd8fb7b0d039c88dec2fca2",
+      "size": 567387,
+      "seed": true,
+      "enable": "shader"
     }
   ],
   "server": {
