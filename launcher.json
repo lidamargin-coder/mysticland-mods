@@ -1,7 +1,7 @@
 {
-    "version":  "1.2.0",
+    "version":  "1.2.1",
     "url":  "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe",
-    "sha256":  "4d4f6bdf74a205362cd1797089503b7799aa0b19fc6058fb9d7c0c641907ef42",
-    "size":  456192,
-    "notes":  "Каталог ресурспаков и шейдеров, логи, самообновление"
+    "sha256":  "d26cbf1123812908c074db23a327b3cc01e5de43e7f2ecb98111def84cbfa4db",
+    "size":  467968,
+    "notes":  "Настоящие иконки паков в каталоге"
 }
