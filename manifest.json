@@ -1,6 +1,6 @@
 {
   "name": "MYSTICLAND",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minecraft": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -39,6 +39,11 @@
       "path": "mods/emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
       "sha256": "46e281d928c9806c06b73eb4185a185ff085a8dfa42c974c98b4251f7b12c8c8",
       "size": 2246411
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.2-mc26.3.jar",
+      "sha256": "5b5128d61b1385a6ea193c903491c8cc80e6798c9e5cb376fa0c004b378bf247",
+      "size": 1522839
     },
     {
       "path": "mods/fabric-api-0.167.0+26.3.jar",
@@ -81,6 +86,11 @@
       "size": 1092685
     },
     {
+      "path": "mods/jei-26.3-fabric-31.23.0.130.jar",
+      "sha256": "3bce4fc2c6e74120761c2f9ac447bdce29d1bf0459e99f4fcb153f19c34ac868",
+      "size": 7140494
+    },
+    {
       "path": "mods/lambdynamiclights-4.13.0+26.3.jar",
       "sha256": "b7550288423affed86370acd80d064876d7e256f5489461b7ff7941627552ab2",
       "size": 1345715
@@ -99,6 +109,11 @@
       "path": "mods/malilib-fabric-26.3-0.30.2.jar",
       "sha256": "abd59f642abd891586bfec2cd1937771ded925081ebe3870d152ca96356b5119",
       "size": 2081094
+    },
+    {
+      "path": "mods/mezz_config-26.3-fabric-0.7.1.jar",
+      "sha256": "d28b3671c2f845522b8a91c9109e95ed6d6bf4682f17299a5872cec05a5cd873",
+      "size": 390537
     },
     {
       "path": "mods/modmenu-21.0.1.jar",
@@ -124,11 +139,6 @@
       "path": "mods/particular-26.3-Fabric-1.6.1.jar",
       "sha256": "1a13400267b74773697d48d8f4e76ded68053fabd976eab4d0d04552516039fd",
       "size": 374548
-    },
-    {
-      "path": "mods/placeholder-api-3.2.0+26.3.jar",
-      "sha256": "d9a5351b42a8d79cfc2e7f2a471472f9e4dff3b13874c8d420dbb93600b91a85",
-      "size": 254959
     },
     {
       "path": "mods/plasmovoice-fabric-26.3-2.2.0-beta.4.jar",
