@@ -185,5 +185,9 @@
       "sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
       "size": 1125377
     }
-  ]
+  ],
+  "server": {
+    "name": "MYSTICLAND",
+    "address": "185.229.207.17:30861"
+  }
 }
