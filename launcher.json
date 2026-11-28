@@ -1,7 +1,7 @@
 {
-    "version":  "1.5.2",
+    "version":  "1.5.3",
     "url":  "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe",
-    "sha256":  "be86d671a3461c1905110ccc44fe301fb28b59abeb0a5eb470d70f5f720f02d2",
-    "size":  521728,
-    "notes":  "Быстрый старт при плохой сети: ник и скин сразу, короткие таймауты, замеры в логе"
+    "sha256":  "4af436eae8cce1ed3b6926a39e143639fd6d1e6136113189b2722ad2c8c5a897",
+    "size":  522752,
+    "notes":  "Диагностика сбоев игры, защита от двойного запуска, быстрее при плохой связи с Ely.by"
 }
