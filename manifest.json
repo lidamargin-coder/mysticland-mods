@@ -1,6 +1,6 @@
 {
   "name": "MYSTICLAND",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "minecraft": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -248,5 +248,8 @@
   "server": {
     "name": "MYSTICLAND",
     "address": "185.229.207.17:30861"
+  },
+  "auth": {
+    "provider": "ely"
   }
 }
