@@ -6,6 +6,8 @@
 # Адрес сервера, версия Minecraft и Fabric берутся из текущего manifest.json на GitHub (или из --base).
 #
 # Запуск:  python tools\make_pack_manifest.py 1.2.0
+#          python tools\make_pack_manifest.py 1.3.0 --auth ely   -- включить обязательный вход через Ely.by в лаунчере
+#          python tools\make_pack_manifest.py 1.3.1 --auth off   -- вернуть вход по нику (офлайн)
 # Результат: release\pack\manifest.json (папки mods/resourcepacks/shaderpacks заливаются в репозиторий как есть).
 import hashlib, json, os, sys, urllib.request
 
@@ -32,11 +34,17 @@ def load_base(arg):
         return json.load(r)
 
 
-version = sys.argv[1] if len(sys.argv) > 1 else None
-base_arg = sys.argv[3] if len(sys.argv) > 3 and sys.argv[2] == "--base" else None
+args = sys.argv[1:]
+version = args[0] if args and not args[0].startswith("--") else None
+base_arg = args[args.index("--base") + 1] if "--base" in args else None
+auth_arg = args[args.index("--auth") + 1] if "--auth" in args else None
 manifest = load_base(base_arg)
 if version:
     manifest["version"] = version
+if auth_arg == "ely":
+    manifest["auth"] = {"provider": "ely"}
+elif auth_arg == "off":
+    manifest.pop("auth", None)
 
 enable = {}
 dpath = os.path.join(PACKS, "defaults.json")
@@ -68,4 +76,4 @@ with open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8") as out:
     json.dump(manifest, out, ensure_ascii=False, indent=2)
     out.write("\n")
 mods = sum(1 for f in files if f["path"].startswith("mods/"))
-print("версия %s: модов %d, стартовых паков %d -> %s" % (manifest["version"], mods, len(files) - mods, os.path.join(OUT, "manifest.json")))
+print("версия %s: модов %d, стартовых паков %d, вход: %s -> %s" % (manifest["version"], mods, len(files) - mods, manifest.get("auth", {}).get("provider", "по нику (офлайн)"), os.path.join(OUT, "manifest.json")))

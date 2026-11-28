@@ -1,7 +1,7 @@
 {
-    "version":  "1.3.1",
+    "version":  "1.4.0",
     "url":  "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe",
-    "sha256":  "53d5bf33303b0418997464f25d9f840449e7c6451d37434133efd88379ca7193",
-    "size":  483328,
-    "notes":  "Новый шрифт: читаемые заголовки и кнопки"
+    "sha256":  "52d709985df72b94e617e9037cacca69c0759245146c4be060bb0c669031f659",
+    "size":  503296,
+    "notes":  "Вход через Ely.by, читаемый шрифт"
 }
