@@ -1,4 +1,3 @@
-# made by m0rc1 | make_pack_manifest.py
 # Собирает manifest.json сборки из локальных папок:
 #   Клиентские моды (бета)\*.jar            -> mods/...
 #   Паки по умолчанию\resourcepacks\*.zip   -> resourcepacks/...   (стартовые: скачиваются один раз)

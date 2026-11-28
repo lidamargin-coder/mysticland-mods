@@ -1,4 +1,3 @@
-// made by m0rc1 | script.js
 (function () {
   'use strict';
 
