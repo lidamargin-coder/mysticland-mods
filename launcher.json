@@ -1,7 +1,7 @@
 {
-    "version":  "1.4.1",
+    "version":  "1.5.0",
     "url":  "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe",
-    "sha256":  "fc55316bf32560c0f5ca7c727ea8d7dff70bcefba1483c3abf86f1c62066fdcb",
-    "size":  503296,
-    "notes":  "Исправлено: вход через Ely.by включается из манифеста"
+    "sha256":  "f25b3362aadd8688119dc91f7b54fcaa79f0321085687a6e96faf1a5bc10fa3f",
+    "size":  520192,
+    "notes":  "3D-модель игрока со скином Ely.by и кнопка Скин"
 }

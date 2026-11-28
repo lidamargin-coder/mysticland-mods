@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MYSTICLAND — лаунчер</title>
-  <meta name="description" content="Mystic Launcher: один маленький exe для сервера MYSTICLAND. Сборка модов обновляется сама, Java и Fabric встроены, есть каталог ресурспаков и шейдеров.">
+  <meta name="description" content="Mystic Launcher: один маленький exe для сервера MYSTICLAND. Вход через Ely.by со скином, сборка модов обновляется сама, Java и Fabric встроены, есть каталог ресурспаков и шейдеров.">
   <meta name="theme-color" content="#051619">
   <meta name="color-scheme" content="dark">
   <meta property="og:title" content="MYSTICLAND — лаунчер">
-  <meta property="og:description" content="Скачал, ввёл ник, играешь. Сборка и всё нужное обновляется само.">
+  <meta property="og:description" content="Скачал, вошёл, играешь. Сборка и всё нужное обновляется само.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://lidamargin-coder.github.io/mysticland-mods/img/main.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -42,7 +42,7 @@
         <div class="hero-text">
           <p class="eyebrow">Добро пожаловать в</p>
           <h1 class="word"><span>MYSTICLAND</span></h1>
-          <p class="lead">Свой лаунчер для сервера. Один маленький файл: скачал, ввёл ник и играешь. Сборка модов, Java и всё нужное обновляется само.</p>
+          <p class="lead">Свой лаунчер для сервера. Один маленький файл: скачал, вошёл в аккаунт и играешь. Сборка модов, Java и всё нужное обновляется само.</p>
           <div class="cta">
             <a class="btn btn-lg js-download" href="https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe" download>
               <svg class="ico" viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><path d="M3 0h2v4h2v1H6v1H5v1H3V6H2V5H1V4h2z" fill="currentColor"/><path d="M0 7h8v1H0z" fill="currentColor"/></svg>
@@ -76,7 +76,7 @@
           <article class="card">
             <span class="px" data-ico="play"></span>
             <h3>Играть в один клик</h3>
-            <p>Введите ник и нажмите «Играть». Вход по нику без аккаунта, а сервер MYSTICLAND уже добавлен в список.</p>
+            <p>Войдите в аккаунт и нажмите «Играть». Сервер MYSTICLAND уже добавлен в список, ничего искать не нужно.</p>
           </article>
           <article class="card">
             <span class="px blue" data-ico="update"></span>
@@ -94,12 +94,22 @@
             <p>Встроенный каталог Modrinth: ищите ресурспаки и шейдеры, ставьте в один клик, включайте и удаляйте прямо из лаунчера.</p>
           </article>
           <article class="card">
+            <span class="px" data-ico="user"></span>
+            <h3>Один аккаунт, один ник</h3>
+            <p>Вход через бесплатный аккаунт Ely.by: регистрация по почте, а ник навсегда закрепляется за вашей почтой. Занять чужой ник нельзя.</p>
+          </article>
+          <article class="card">
+            <span class="px blue" data-ico="skin"></span>
+            <h3>Ваш скин видят все</h3>
+            <p>Скин и 3D-модель вашего игрока прямо в лаунчере. Кнопка «Скин» открывает загрузку нового, а на сервере его увидят все игроки.</p>
+          </article>
+          <article class="card">
             <span class="px" data-ico="bars"></span>
             <h3>Онлайн сервера под рукой</h3>
             <p>Сколько игроков сейчас на сервере, видно в шапке окна. Лаунчер сам создаёт ярлык на рабочем столе.</p>
           </article>
           <article class="card">
-            <span class="px blue" data-ico="doc"></span>
+            <span class="px" data-ico="doc"></span>
             <h3>Обновляется и помогает</h3>
             <p>Сам обновляет и себя. Если что-то сломалось, «Отчёт» в настройках одним кликом копирует версии и логи для администратора.</p>
           </article>
@@ -121,8 +131,12 @@
         </header>
         <div class="gallery">
           <figure>
-            <button class="shot" type="button" data-i="0"><img src="img/main.png" width="1000" height="640" loading="lazy" alt="Главный экран лаунчера"></button>
-            <figcaption><strong>Главный экран</strong><span>Ник, кнопка «Играть», статус сервера и версия сборки.</span></figcaption>
+            <button class="shot" type="button" data-i="0"><img src="img/main.png" width="1000" height="640" loading="lazy" alt="Главный экран лаунчера: 3D-модель игрока со скином, ник, кнопки «Играть» и «Скин»"></button>
+            <figcaption><strong>Главный экран</strong><span>Ваш скин в 3D, кнопка «Играть», кнопка «Скин», статус сервера и версия сборки.</span></figcaption>
+          </figure>
+          <figure>
+            <button class="shot" type="button" data-i="1"><img src="img/login.png" width="1000" height="640" loading="lazy" alt="Окно входа: почта или ник и пароль, кнопки «Войти» и «Регистрация»"></button>
+            <figcaption><strong>Вход</strong><span>Аккаунт Ely.by: регистрация по почте, один ник на одну почту.</span></figcaption>
           </figure>
           <figure>
             <button class="shot" type="button" data-i="1"><img src="img/splash.png" width="1000" height="640" loading="lazy" alt="Экран загрузки с полосой прогресса"></button>
@@ -165,8 +179,8 @@
           <li>
             <span class="num">2</span>
             <div>
-              <h3>Запустите и введите ник</h3>
-              <p>Ник: от 3 до 16 символов, латиница, цифры и «_». Если Windows показала синее окно SmartScreen, нажмите «Подробнее» и «Выполнить в любом случае»: у файла нет платной цифровой подписи.</p>
+              <h3>Войдите в аккаунт Ely.by</h3>
+              <p>Нет аккаунта? Нажмите «Регистрация» в окне входа: это бесплатно, по почте. Если Windows показала синее окно SmartScreen, нажмите «Подробнее» и «Выполнить в любом случае»: у файла нет платной цифровой подписи.</p>
             </div>
           </li>
           <li>
@@ -204,8 +218,12 @@
             <p>Нет. Java, Minecraft 26.3, Fabric и моды лаунчер скачивает сам. Всё лежит в папке <code>%APPDATA%\.mysticland</code>.</p>
           </details>
           <details>
-            <summary>Нужен ли аккаунт?</summary>
-            <p>Лаунчер входит по нику, без аккаунта Microsoft. Ник сохраняется, поэтому скин и инвентарь не теряются между запусками.</p>
+            <summary>Нужен ли аккаунт и лицензия Minecraft?</summary>
+            <p>Нужен бесплатный аккаунт Ely.by (регистрация по почте, ссылка есть в окне входа). Лицензия Minecraft не нужна. Ник закрепляется за вашей почтой, по этому нику вас узнают и на сервере.</p>
+          </details>
+          <details>
+            <summary>Как сменить скин?</summary>
+            <p>Нажмите «Скин» рядом с ником в лаунчере: откроется страница загрузки скина на ely.by. После перезахода на сервер его увидят все игроки, а новая модель появится и в лаунчере.</p>
           </details>
           <details>
             <summary>Как лаунчер обновляется?</summary>

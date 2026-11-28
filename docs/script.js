@@ -53,6 +53,8 @@
     chip: ['XXXXXXXX', 'X......X', 'X.XXXX.X', 'X.X..X.X', 'X.XXXX.X', 'X......X', 'XXXXXXXX', '........'],
     grid: ['XXX.XXX.', 'XXX.XXX.', 'XXX.XXX.', '........', 'XXX.XXX.', 'XXX.XXX.', 'XXX.XXX.', '........'],
     bars: ['.......X', '.......X', '.....X.X', '.....X.X', '...X.X.X', '...X.X.X', '.X.X.X.X', '.X.X.X.X'],
+    user: ['..XXXX..', '..XXXX..', '..XXXX..', '...XX...', '.XXXXXX.', 'XXXXXXXX', 'XXXXXXXX', 'XXXXXXXX'],
+    skin: ['..XXXX..', '..X..X..', '..XXXX..', 'XXXXXXXX', 'X.XXXX.X', 'X.XXXX.X', '..X..X..', '..X..X..'],
     doc: ['XXXXXX..', 'X....XX.', 'X.XX.XXX', 'X....XXX', 'X.XXXX.X', 'X......X', 'X.XXXX.X', 'XXXXXXXX']
   };
   document.querySelectorAll('.px[data-ico]').forEach(function (el) {
