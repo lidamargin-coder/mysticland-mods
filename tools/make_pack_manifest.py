@@ -58,6 +58,9 @@ spath = os.path.join(ROOT, "tools", "modrinth_sources.json")
 if os.path.isfile(spath):
     sources = json.load(open(spath, encoding="utf-8"))
 
+# тяжёлые визуальные моды (только клиентские): в «лёгком режиме» лаунчера (с 2.0.3) не ставятся
+HEAVY = ("punchy-", "subtleeffects-")
+
 files = []
 if os.path.isdir(MODS):
     for name in sorted(os.listdir(MODS)):
@@ -66,6 +69,8 @@ if os.path.isdir(MODS):
             entry = {"path": "mods/" + name, "sha256": sha256(full), "size": os.path.getsize(full)}
             if name in sources:
                 entry["url"] = sources[name]
+            if name.lower().startswith(HEAVY):
+                entry["heavy"] = True
             files.append(entry)
 for folder in ("resourcepacks", "shaderpacks"):
     base = os.path.join(PACKS, folder)

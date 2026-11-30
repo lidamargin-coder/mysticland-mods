@@ -1,7 +1,7 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "url": "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe",
-  "sha256": "9ecd1df4a9ca42c234843810d45240124bbd936bfbaa9bc5d450431d0c8a2cde",
-  "size": 1487872,
-  "notes": "Лаунчер убирает моды, которых нет в сборке, в корзину и сам чинит вылет при графике Vulkan."
+  "sha256": "4728e55e2a04b4983a4be147fcb98f4c8ade803a93296eb99ecd508275cb57b8",
+  "size": 1488384,
+  "notes": "Новый переключатель «Лёгкий режим» в настройках: без анимаций рук и мелких эффектов, чтобы поднять FPS."
 }
