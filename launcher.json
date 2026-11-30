@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "url": "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe",
-  "sha256": "adda1f5975552da200820612cddf4f5b1b8b49be5a20dc09befd43b87951ed60",
-  "size": 1452032,
-  "notes": "Новый дизайн лаунчера: тёмный с оранжевым, плавные анимации, новый значок. Скин обновляется сам."
+  "sha256": "da763be16ef44565e5921a0383b1e2a86d6f28f8d999023bff97d9057d16333f",
+  "size": 1482752,
+  "notes": "Персонаж стал плавнее, нагрузка на процессор в несколько раз меньше. Обновитесь: без этого новые моды не скачаются."
 }
