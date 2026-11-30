@@ -1,5 +1,6 @@
 # Собирает manifest.json сборки из локальных папок:
 #   Клиентские моды (бета)\*.jar            -> mods/...
+#   tools\modrinth_sources.json              -- какие из них качаются с Modrinth (обновляет tools\modrinth_sources.py)
 #   Паки по умолчанию\resourcepacks\*.zip   -> resourcepacks/...   (стартовые: скачиваются один раз)
 #   Паки по умолчанию\shaderpacks\*.zip     -> shaderpacks/...     (стартовые: скачиваются один раз)
 # Какой пак включать по умолчанию, задаёт Паки по умолчанию\defaults.json: {"enable": {"shaderpacks/Имя.zip": "shader"}}
@@ -51,12 +52,21 @@ dpath = os.path.join(PACKS, "defaults.json")
 if os.path.isfile(dpath):
     enable = json.load(open(dpath, encoding="utf-8")).get("enable", {})
 
+# моды, лицензия которых не разрешает перевыкладывать файл: лаунчер (с 2.0.1) качает их прямо с Modrinth
+sources = {}
+spath = os.path.join(ROOT, "tools", "modrinth_sources.json")
+if os.path.isfile(spath):
+    sources = json.load(open(spath, encoding="utf-8"))
+
 files = []
 if os.path.isdir(MODS):
     for name in sorted(os.listdir(MODS)):
         full = os.path.join(MODS, name)
         if os.path.isfile(full) and name.lower().endswith(".jar"):
-            files.append({"path": "mods/" + name, "sha256": sha256(full), "size": os.path.getsize(full)})
+            entry = {"path": "mods/" + name, "sha256": sha256(full), "size": os.path.getsize(full)}
+            if name in sources:
+                entry["url"] = sources[name]
+            files.append(entry)
 for folder in ("resourcepacks", "shaderpacks"):
     base = os.path.join(PACKS, folder)
     if not os.path.isdir(base):
@@ -76,4 +86,5 @@ with open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8") as out:
     json.dump(manifest, out, ensure_ascii=False, indent=2)
     out.write("\n")
 mods = sum(1 for f in files if f["path"].startswith("mods/"))
+print("с Modrinth (в репозиторий не заливать): %d" % sum(1 for f in files if "url" in f))
 print("версия %s: модов %d, стартовых паков %d, вход: %s -> %s" % (manifest["version"], mods, len(files) - mods, manifest.get("auth", {}).get("provider", "по нику (офлайн)"), os.path.join(OUT, "manifest.json")))
