@@ -1,7 +1,7 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "url": "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe",
-  "sha256": "da763be16ef44565e5921a0383b1e2a86d6f28f8d999023bff97d9057d16333f",
-  "size": 1482752,
-  "notes": "Персонаж стал плавнее, нагрузка на процессор в несколько раз меньше. Обновитесь: без этого новые моды не скачаются."
+  "sha256": "9ecd1df4a9ca42c234843810d45240124bbd936bfbaa9bc5d450431d0c8a2cde",
+  "size": 1487872,
+  "notes": "Лаунчер убирает моды, которых нет в сборке, в корзину и сам чинит вылет при графике Vulkan."
 }
