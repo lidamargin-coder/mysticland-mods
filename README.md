@@ -1,4 +1,3 @@
-<!-- made by m0rc1 | README.md -->
 # MYSTICLAND
 
 Клиентская сборка для Minecraft 26.3 (Fabric 0.20.1). Скачивается и обновляется лаунчером Mystic Launcher.
