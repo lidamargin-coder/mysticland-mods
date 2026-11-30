@@ -1,0 +1,228 @@
+{
+  "mods": [
+    {
+      "group": "Магия и бой",
+      "items": [
+        {
+          "name": "Волшебники",
+          "desc": "Магия огня, льда и тайной силы. Посохи и мантии",
+          "icon": "https://cdn.modrinth.com/data/NkGaQMDA/06c5350c207bddffefdfea0b6fc80269d683bbd7_96.webp"
+        },
+        {
+          "name": "Паладины и жрецы",
+          "desc": "Защита и лечение союзников, щиты и булавы",
+          "icon": "https://cdn.modrinth.com/data/FxXkHaLe/0d64c2fad819691a42c9b6e436c4914c6ce4b413_96.webp"
+        },
+        {
+          "name": "Разбойники и воины",
+          "desc": "Кинжалы, тяжёлое оружие и боевые приёмы",
+          "icon": "https://cdn.modrinth.com/data/3MKqoGuP/5dc4e73e3a2fa08fdcba074961b28bd842847037_96.webp"
+        },
+        {
+          "name": "Лучники",
+          "desc": "Новые луки, арбалеты и умения стрелка",
+          "icon": "https://cdn.modrinth.com/data/QgooUXAJ/cd623d827366323dd4d604a25c4b7f74cfda353d_96.webp"
+        },
+        {
+          "name": "Дерево навыков",
+          "desc": "Прокачка своего класса и открытие умений",
+          "icon": "https://cdn.modrinth.com/data/PjDhruSC/bace75ef00b3f21b8a1bba68ba7888702c233067_96.webp"
+        },
+        {
+          "name": "Руны",
+          "desc": "Крафт рун: это заряды для заклинаний",
+          "icon": "https://cdn.modrinth.com/data/lP9Yrr1E/d80117583d3b45e7e8d902e3e7e27ef15ee9b4dd_96.webp"
+        },
+        {
+          "name": "Украшения",
+          "desc": "Самоцветы под землёй, кольца и ожерелья из них",
+          "icon": "https://cdn.modrinth.com/data/sNJAIjUm/2eece212d22ebb4387f0b64df55d945e496d6e8c_96.webp"
+        },
+        {
+          "name": "Реликвии",
+          "desc": "Мощные артефакты в отдельные слоты",
+          "icon": "https://cdn.modrinth.com/data/BDQucwF0/6aac428c17df067875dfff8a37b6f2a3535ea2cc_96.webp"
+        },
+        {
+          "name": "Critical Strike",
+          "desc": "Шанс критического удара у оружия и снаряжения",
+          "icon": "https://cdn.modrinth.com/data/ilvNBzFn/105a93920143c5f87703a7db10f0edb3e4ca4a75_96.webp"
+        }
+      ]
+    },
+    {
+      "group": "Мир и мобы",
+      "items": [
+        {
+          "name": "Tectonic",
+          "desc": "Высокие горы, глубокие долины, другой рельеф",
+          "icon": "https://cdn.modrinth.com/data/lWDHr9jE/d8b3413f797479dcc0d8764756613e449a358a2e_96.webp"
+        },
+        {
+          "name": "Towns and Towers",
+          "desc": "Новые деревни, аванпосты и корабли",
+          "icon": "https://cdn.modrinth.com/data/DjLobEOy/f7f552ec019c9ad8b777c9ab5eecbb95da8707a0_96.webp"
+        },
+        {
+          "name": "Dungeons and Taverns",
+          "desc": "Подземелья, таверны и другие постройки",
+          "icon": "https://cdn.modrinth.com/data/tpehi7ww/429ba22d212868940cdd82465df949ac51c9791e_96.webp"
+        },
+        {
+          "name": "Explorify",
+          "desc": "Небольшие находки в духе ванильной игры",
+          "icon": "https://cdn.modrinth.com/data/HSfsxuTo/e036a417f857abd937326db5c131296ad88bad5b_96.webp"
+        },
+        {
+          "name": "The Graveyard",
+          "desc": "Боссы, мобы и постройки кладбищенской темы",
+          "icon": "https://cdn.modrinth.com/data/QivVPB8W/0549285b940156bca595f49a05aaf22916e87b0f_96.webp"
+        },
+        {
+          "name": "Friends & Foes",
+          "desc": "Мобы, не победившие в голосованиях Mojang",
+          "icon": "https://cdn.modrinth.com/data/POQ2i9zu/0d5db692d86ca2f99935ebc01123d4c55a714122_96.webp"
+        },
+        {
+          "name": "Naturalist",
+          "desc": "Дикие животные со своими повадками",
+          "icon": "https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5_96.webp"
+        }
+      ]
+    },
+    {
+      "group": "Стройка",
+      "items": [
+        {
+          "name": "Мебель Macaw's",
+          "desc": "Стулья, столы, шкафы, комоды",
+          "icon": "https://cdn.modrinth.com/data/dtWC90iB/2d2fdc39e9ab4c1cc56c6ce2785b6d60343bb86d_96.webp"
+        },
+        {
+          "name": "Мосты Macaw's",
+          "desc": "Мосты из разных материалов",
+          "icon": "https://cdn.modrinth.com/data/GURcjz8O/5cd0895fdcde03f1d970ef910dd9287fb881bdc6_96.webp"
+        },
+        {
+          "name": "Двери Macaw's",
+          "desc": "Много новых дверей",
+          "icon": "https://cdn.modrinth.com/data/kNxa8z3e/ced8fa00264400cbe06d622b92a6d1106cedc65d_96.webp"
+        },
+        {
+          "name": "Крыши Macaw's",
+          "desc": "Настоящие скатные крыши",
+          "icon": "https://cdn.modrinth.com/data/B8jaH3P1/e6652e3ddfe1cc21188c7bf354a4570292791864_96.webp"
+        },
+        {
+          "name": "Beautify",
+          "desc": "Декор в ванильном стиле",
+          "icon": "https://cdn.modrinth.com/data/DhSSvaxs/c13d3f6a8ea281ecea904e10daa7d4de7147c22c.png"
+        }
+      ]
+    },
+    {
+      "group": "Фишки сервера",
+      "items": [
+        {
+          "name": "Дома и варпы",
+          "desc": "Дома, варпы, телепорт, переносные верстак и сундуки"
+        },
+        {
+          "name": "Крафты сервера",
+          "desc": "Команда /crafts открывает все особые рецепты"
+        },
+        {
+          "name": "Новые чары",
+          "desc": "Магнит, Автоплавка, Шустрый, Реактивный полёт"
+        },
+        {
+          "name": "Золотые буры",
+          "desc": "Бур 3×3 и мега-бур 9×9"
+        },
+        {
+          "name": "Мега ТНТ",
+          "desc": "Взрыв в 10 раз мощнее. 4 ТНТ крестом и алмаз в центре"
+        },
+        {
+          "name": "Торговый автомат",
+          "desc": "Команда /trade: предложить обмен админу"
+        }
+      ]
+    },
+    {
+      "group": "Общение и удобства",
+      "items": [
+        {
+          "name": "Голосовой чат",
+          "desc": "Plasmo Voice: слышно тех, кто рядом",
+          "icon": "https://cdn.modrinth.com/data/1bZhdhsH/72c1641d4af92d93546958a2c87e0b5fd1c3f650_96.webp"
+        },
+        {
+          "name": "Эмоции",
+          "desc": "Emotecraft: танцы и жесты",
+          "icon": "https://cdn.modrinth.com/data/pZ2wrerK/eed7e2c9851392e5879c7d7cb763f142f124e6d2_96.webp"
+        },
+        {
+          "name": "Сидение",
+          "desc": "Sit!: можно садиться на ступеньки и плиты",
+          "icon": "https://cdn.modrinth.com/data/EsYqsGV4/71461cf2b1d553f5d7217e1cabf03bf4e1e350f4.png"
+        },
+        {
+          "name": "Фотоаппарат",
+          "desc": "Camerapture: снимки и картины из них",
+          "icon": "https://cdn.modrinth.com/data/9dzLWnmZ/d3f081399ed5b14cc56911417983ccb1be79cc63_96.webp"
+        },
+        {
+          "name": "Метки",
+          "desc": "Ping Wheel: показать место напарникам",
+          "icon": "https://cdn.modrinth.com/data/QQXAdCzh/6d15088ddd1e07abcba1a2e796d1f9c7a3138b1d_96.webp"
+        },
+        {
+          "name": "Рубка деревьев",
+          "desc": "FallingTree: дерево падает целиком",
+          "icon": "https://cdn.modrinth.com/data/Fb4jn8m6/02610e2f41e1a4ea06b36ad5034be2b3d03b8f88_96.webp"
+        },
+        {
+          "name": "Сбор урожая",
+          "desc": "Правый клик по грядке: собрать и посадить снова",
+          "icon": "https://cdn.modrinth.com/data/Cnejf5xM/b6e535989217836c2adc49b06f4b3c8f429afda3_96.webp"
+        },
+        {
+          "name": "Веб-карта",
+          "desc": "BlueMap: 3D-карта мира, 185.229.207.17:22007",
+          "icon": "https://cdn.modrinth.com/data/swbUV1cr/b9a17ab8c850046101a47e62037225c9b007a2ca_96.webp"
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "30.11.2026",
+      "title": "Фото, мебель и животные",
+      "lines": [
+        "+ Camerapture: фотоаппарат и картины",
+        "+ Macaw's: мебель, мосты, двери и крыши; Beautify: декор",
+        "+ Naturalist: дикие животные; Sit!: сидение",
+        "+ Веб-карта мира BlueMap"
+      ]
+    },
+    {
+      "date": "30.11.2026",
+      "title": "Магия вместо Create",
+      "lines": [
+        "+ Классы: волшебники, паладины и жрецы, разбойники и воины, лучники",
+        "+ Дерево навыков, руны, украшения, реликвии, критические удары",
+        "− Create и все его дополнения"
+      ]
+    },
+    {
+      "date": "29.11.2026",
+      "title": "Новые мобы и боссы",
+      "lines": [
+        "+ Friends & Foes: мобы из голосований",
+        "+ The Graveyard: боссы и постройки",
+        "+ Create с дополнениями (позже убран)"
+      ]
+    }
+  ]
+}

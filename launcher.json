@@ -1,7 +1,7 @@
 {
-  "version": "2.0.3",
+  "version": "2.1.0",
   "url": "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe",
-  "sha256": "4728e55e2a04b4983a4be147fcb98f4c8ade803a93296eb99ecd508275cb57b8",
-  "size": 1488384,
-  "notes": "Новый переключатель «Лёгкий режим» в настройках: без анимаций рук и мелких эффектов, чтобы поднять FPS."
+  "sha256": "ddad4d733b13b1c825dbd64850c4498a7a69ce1105c34b696707408872541582",
+  "size": 1535488,
+  "notes": "Список игроков на сервере и вкладки «Моды» и «Изменения»."
 }
