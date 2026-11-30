@@ -1,6 +1,6 @@
 {
   "name": "MYSTICLAND",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "minecraft": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -11,14 +11,19 @@
       "size": 180194
     },
     {
+      "path": "mods/archers-fabric-3.1.4+26.3.jar",
+      "sha256": "b5fe34835f593c7d7fc0682e1b7f1f1e4c2048f388419d8ebc14480d4fd9add7",
+      "size": 964820
+    },
+    {
+      "path": "mods/armor_model_api-fabric-1.1.2+26.3.jar",
+      "sha256": "e253200bd268e4bb0d02d24247d03abddd6a057121cd4b80cccbbc17c84a329c",
+      "size": 101021
+    },
+    {
       "path": "mods/baguettelib-26.3-Fabric-2.0.8.jar",
       "sha256": "b7e635eab1e659764e1968dbbd31107e0ecaa08c8afb50acd315b34fcd5826c7",
       "size": 106523
-    },
-    {
-      "path": "mods/BellsAndWhistles-0.4.7+fly-mc26.3.jar",
-      "sha256": "f60948ad2b83d5e24b4cd307a7fc63b2ffe0ac9810b39f53117c360799f3ea3a",
-      "size": 734560
     },
     {
       "path": "mods/blur-fabric-6.3.1+26.3.jar",
@@ -26,44 +31,19 @@
       "size": 210270
     },
     {
+      "path": "mods/bundle-api-fabric-5.0.0+26.3.jar",
+      "sha256": "0b028fa6afbf714fb3ebf7ea36abf3044abafc39eb9c53ff61ce66c65844339f",
+      "size": 110433
+    },
+    {
       "path": "mods/cloth-config-fabric-26.3.161.jar",
       "sha256": "fcc63f434593d996c601402e019476014ed9e7562acefd27f764ead740aef4a4",
       "size": 1135028
     },
     {
-      "path": "mods/create-fly-26.3-6.0.9-2.jar",
-      "sha256": "016b7a33a634b1964460d30c81f57aab9b4beae78673f1729f653cee3673e09e",
-      "size": 21541589
-    },
-    {
-      "path": "mods/create_connected-1.3.3.3+fly-mc26.3.jar",
-      "sha256": "6a0ed84f310ff02a44c11ec56c7b177a33fd65aac0ddd7ebb61f18186bb23a94",
-      "size": 6579810
-    },
-    {
-      "path": "mods/createaddition-1.7.2.4+fly-mc26.3.jar",
-      "sha256": "60589112633f1898793498259e7dec134863d47fa2f608cf225c42d40b14ca26",
-      "size": 2142136
-    },
-    {
-      "path": "mods/CreateBitsnBobs-2.3.5.3+fly-mc26.3.jar",
-      "sha256": "9513356b9c843ee3919dd157ab4e6a3320408ecb4ae1eb22b93d71be9dd7ff8b",
-      "size": 3778716
-    },
-    {
-      "path": "mods/CreateDeco-2.1.3.2+fly-mc26.3.jar",
-      "sha256": "9d6b35fd820051bedd15ec63ea4e5100d9fa9e92be3881410aa91d2373810ef5",
-      "size": 4630127
-    },
-    {
-      "path": "mods/CreateDieselGenerators-1.3.15.4+fly-mc26.3.jar",
-      "sha256": "64d267ef23119a3559949b6ab13a723f79e309cdb2747b9f15db4a6377dac6d5",
-      "size": 2858590
-    },
-    {
-      "path": "mods/CreateReiViewer-1.0.3+fly-mc26.3.jar",
-      "sha256": "02ddc918fcb5eb8e5f03c2202c92b5956e3c9e08c8d0249f57ebbbbb491adfc8",
-      "size": 420114
+      "path": "mods/critical_strike-fabric-1.0.6+26.3.jar",
+      "sha256": "a380ede107d6affb3457abf9ede7a0003f5446d1fee28c388f09f12cf2914933",
+      "size": 157429
     },
     {
       "path": "mods/diorama-0.11.0+26.3.jar",
@@ -151,6 +131,11 @@
       "size": 7140494
     },
     {
+      "path": "mods/jewelry-fabric-2.5.1+26.3.jar",
+      "sha256": "39c528e810d16ac6b2763d4a43a742e521c9938aab5737160359791e41de623d",
+      "size": 677532
+    },
+    {
       "path": "mods/lambdynamiclights-4.13.0+26.3.jar",
       "sha256": "b7550288423affed86370acd80d064876d7e256f5489461b7ff7941627552ab2",
       "size": 1345715
@@ -201,6 +186,11 @@
       "size": 1866974
     },
     {
+      "path": "mods/paladins-fabric-3.1.4.1+26.3.jar",
+      "sha256": "45f76b46493cdbc34010ba70eb2a98814b47c8422e8e2f6d356a50a9b692bc5d",
+      "size": 3139847
+    },
+    {
       "path": "mods/particular-26.3-Fabric-1.6.1.jar",
       "sha256": "1a13400267b74773697d48d8f4e76ded68053fabd976eab4d0d04552516039fd",
       "size": 374548
@@ -216,14 +206,14 @@
       "size": 14378449
     },
     {
-      "path": "mods/PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
-      "sha256": "4e9e78a1607223342566978b9c3522172879d1aa08412a6c3072468a60c57035",
-      "size": 411384
+      "path": "mods/PlayerAnimationLibMerged-1.2.10+mc.26.3.jar",
+      "sha256": "87defcd2665367ccaa1afbc0aefe993fa84d8132a66dbea30d73d7f53a7ab144",
+      "size": 412466
     },
     {
-      "path": "mods/PowerGrid-0.6.2.5+fly-mc26.3.jar",
-      "sha256": "477583f85092e3391d14a1896df6616bb2ccc31a48b8bd0b128bdd1e782ce159",
-      "size": 5056954
+      "path": "mods/puffish_skills-0.19.2-26.3-fabric.jar",
+      "sha256": "ca15bb10b8638a14ef60b47a9cfe854f827f480e8cf43a0f17afc61cde4b6443",
+      "size": 642844
     },
     {
       "path": "mods/punchy-3.2b-fabric-26.3.jar",
@@ -231,9 +221,19 @@
       "size": 5100736
     },
     {
+      "path": "mods/ranged_weapon_api-fabric-4.0.0+26.3.jar",
+      "sha256": "61c7551c46ccb078f4278df21a2417c06f02b958b51a55b43160060598a976af",
+      "size": 158362
+    },
+    {
       "path": "mods/reeses-sodium-options-fabric-2.2.5+mc26.3.jar",
       "sha256": "b692acb0f84d7477deae48e2ba0908e1913c0d87db53daa4d23cbe646e9028f0",
       "size": 258082
+    },
+    {
+      "path": "mods/relics-fabric-1.4.1+26.3.jar",
+      "sha256": "7b4c49925b92b5d4aef548f3b132d4d168d5755a271280cfec832871de440b36",
+      "size": 2204608
     },
     {
       "path": "mods/ResourcefulLib-6.0.1.jar",
@@ -241,14 +241,24 @@
       "size": 458351
     },
     {
+      "path": "mods/rogues-fabric-3.1.4.1+26.3.jar",
+      "sha256": "f53705599cd13332008a3cd06b1dc33c3558ca2d806fe0400260c6497b1a3268",
+      "size": 1810048
+    },
+    {
+      "path": "mods/runes-fabric-1.3.2+26.3.jar",
+      "sha256": "8515d3c5eb4d691655fa1663538cbfb6fbcc42001a0c9a73e28df7e990aea6bb",
+      "size": 386519
+    },
+    {
       "path": "mods/shulkerboxtooltip-fabric-5.4.3+26.3.jar",
       "sha256": "2d4a8abd7f7b66daa5073bf5ea2871b3f2d94864d2497d945f71cc961980aaa6",
       "size": 424841
     },
     {
-      "path": "mods/SNR.FLY-STABLE-1.5.jar",
-      "sha256": "b1eac87380418aa6c5f1c1964a38e07be268ef66fbeb7fb684d55e033ecbf5ad",
-      "size": 25801083
+      "path": "mods/skill_tree-fabric-1.6.2+26.3.jar",
+      "sha256": "cb1e1b22e7aaf71b05e893445de9f2e7f4869e3c4d97073cc4487cd3f83857c7",
+      "size": 2990928
     },
     {
       "path": "mods/sodium-extra-fabric-0.9.5+mc26.3.jar",
@@ -266,9 +276,29 @@
       "size": 8143246
     },
     {
+      "path": "mods/spell_engine-fabric-1.10.9+26.3.jar",
+      "sha256": "44cee78c011ef322313650dc9c2b9d1d2a3d6b4755adf1d9e83aced4d412cfa3",
+      "size": 4763225
+    },
+    {
+      "path": "mods/spell_power-fabric-1.6.2+26.3.jar",
+      "sha256": "df0700ac1ee12caf026975fb774ace28298b501586597e4b2e0083df5757733e",
+      "size": 226520
+    },
+    {
+      "path": "mods/structure_pool_api-fabric-1.3.0+26.3.jar",
+      "sha256": "c65feccbb0ba125a04d89545b227205afa070852b0b41827a1d1794bf744e62b",
+      "size": 127264
+    },
+    {
       "path": "mods/SubtleEffects-fabric-26.3-1.15.3.jar",
       "sha256": "d19241f96b5cb3a6148c64f661416843aa37edd58c90345f9314faabb6b5a5d7",
       "size": 3546137
+    },
+    {
+      "path": "mods/trinkets-4.2.1+26.3.jar",
+      "sha256": "ded1231c616a9af0a181238ffe041727101179c8df0c52b3054d4d04403e3033",
+      "size": 663821
     },
     {
       "path": "mods/villagertradingplus-fabric-mc26.3-1.1.0.jar",
@@ -289,6 +319,11 @@
       "path": "mods/weatherglass-0.6.2-26.3-fabric.jar",
       "sha256": "ad4be66f5d03a0b256a8ebe46094efe47c1bf3d00d3b0166d67dde4c4b3641f3",
       "size": 640601
+    },
+    {
+      "path": "mods/wizards-fabric-3.1.4+26.3.jar",
+      "sha256": "2e0aec81a558100543ec9e6500285101a9d61ec68daec32fded61fd31b884721",
+      "size": 4570044
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
