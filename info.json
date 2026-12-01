@@ -42,11 +42,6 @@
           "name": "Реликвии",
           "desc": "Мощные артефакты в отдельные слоты",
           "icon": "https://cdn.modrinth.com/data/BDQucwF0/6aac428c17df067875dfff8a37b6f2a3535ea2cc_96.webp"
-        },
-        {
-          "name": "Critical Strike",
-          "desc": "Шанс критического удара у оружия и снаряжения",
-          "icon": "https://cdn.modrinth.com/data/ilvNBzFn/105a93920143c5f87703a7db10f0edb3e4ca4a75_96.webp"
         }
       ]
     },
@@ -196,6 +191,14 @@
     }
   ],
   "changes": [
+    {
+      "date": "01.12.2026",
+      "title": "Без Critical Strike",
+      "lines": [
+        "− Critical Strike: случайный крит у оружия и снаряжения",
+        "+ Обычные криты в прыжке снова работают"
+      ]
+    },
     {
       "date": "30.11.2026",
       "title": "Фото, мебель и животные",

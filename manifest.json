@@ -1,6 +1,6 @@
 {
   "name": "MYSTICLAND",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "minecraft": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -50,11 +50,6 @@
       "path": "mods/cloth-config-fabric-26.3.161.jar",
       "sha256": "fcc63f434593d996c601402e019476014ed9e7562acefd27f764ead740aef4a4",
       "size": 1135028
-    },
-    {
-      "path": "mods/critical_strike-fabric-1.0.6+26.3.jar",
-      "sha256": "a380ede107d6affb3457abf9ede7a0003f5446d1fee28c388f09f12cf2914933",
-      "size": 157429
     },
     {
       "path": "mods/diorama-0.11.0+26.3.jar",
