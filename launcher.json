@@ -1,7 +1,7 @@
 {
-  "version": "2.1.1",
-  "url": "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe?v=eb9202812dedf957",
-  "sha256": "eb9202812dedf9576b710add7c7c2a68c6ee2f39bc3a6cd4eb02a41361fa3786",
-  "size": 1536000,
-  "notes": "Исправлено мигание тени у списка игроков."
+    "version":  "2.2.0",
+    "url":  "https://raw.githubusercontent.com/lidamargin-coder/mysticland-mods/main/launcher/Mystic%20Launcher.exe?v=41da81a2cd261707",
+    "sha256":  "41da81a2cd26170777ed5a81418b8f3bddde54e345088794c498595821beeaa0",
+    "size":  1568256,
+    "notes":  "Новый список модов: плитки с картинками и описаниями."
 }
